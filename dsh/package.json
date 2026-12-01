@@ -1,6 +1,6 @@
 {
   "name": "dsh-paperlocus",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "PaperLocus for DeepSeek Harness — reference-aware whole-paper reading, literature positioning and reusable Markdown research notes. Opt-in skill-only bundle.",
   "license": "MIT",
   "type": "module",
